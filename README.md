@@ -57,3 +57,13 @@ staymetrics_pro/
    streamlit run app.py
    ```
 5. Open the local URL printed in the terminal (for example, `http://localhost:8501`).
+
+---
+
+## Project Objectives
+
+- Analyze hotel booking and cancellation patterns.
+- Identify factors affecting booking cancellations.
+- Understand customer booking behavior.
+- Visualize important hotel booking statistics.
+- Support data-driven decision-making.
