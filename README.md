@@ -67,3 +67,15 @@ staymetrics_pro/
 - Understand customer booking behavior.
 - Visualize important hotel booking statistics.
 - Support data-driven decision-making.
+
+---
+
+## Learning Outcomes
+
+- Understanding data cleaning and preprocessing techniques.
+- Performing Exploratory Data Analysis (EDA).
+- Analyzing hotel booking and cancellation trends.
+- Identifying factors influencing customer booking behavior.
+- Creating meaningful data visualizations.
+- Developing an analytics dashboard using Python and Streamlit.
+- Improving analytical and problem-solving skills.
